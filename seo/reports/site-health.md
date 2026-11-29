@@ -1,6 +1,6 @@
 # SaaSpare SEO Helper Health Dashboard
 
-Generated: 2026-11-28T12:47:32+00:00
+Generated: 2026-11-29T13:04:00+00:00
 Mode: `apply-safe`
 
 ## Current Score
