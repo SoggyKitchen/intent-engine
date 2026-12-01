@@ -19,14 +19,12 @@ These are not safe to fake or mass rewrite.
 - `/pages/v3-preview-library`: missing_correction_cta, missing_trustbox, thin_buyer_page
 - `/pages/v3-preview-shortlist`: missing_correction_cta, missing_trustbox, thin_buyer_page
 - `/`: missing_correction_cta
-- `/pages/salesforce-pricing-history-2026`: missing_correction_cta, missing_methodology
 - `/pages/v3-preview-roi-calculator`: missing_correction_cta, missing_trustbox, thin_buyer_page
 - `/pages/best-saas-deals-this-week-2026`: missing_correction_cta, missing_methodology, missing_trustbox, thin_buyer_page
 - `/pages/7-best-ramp-alternatives-in-2026-free-paid`: missing_correction_cta, missing_methodology, missing_trustbox, thin_buyer_page
 - `/pages/v3-preview-deal-radar`: missing_correction_cta, missing_trustbox, thin_buyer_page
-- `/pages/freshbooks-pricing-history-2026`: missing_correction_cta, missing_methodology, thin_buyer_page
-- `/pages/quickbooks-pricing-history-2026`: missing_correction_cta, missing_methodology, thin_buyer_page
 - `/pages/engagebay-free-trial-2026-how-to-get-it-step-by-step`: missing_correction_cta, missing_methodology, missing_trustbox
+- `/pages/salesforce-pricing-history-2026`: missing_correction_cta, missing_methodology
 - `/pages/sucuri-free-trial-2026-how-to-get-it-step-by-step`: missing_correction_cta, missing_methodology, missing_trustbox
 - `/pages/does-fiverr-have-a-free-plan-2026-full-breakdown`: missing_correction_cta, missing_trustbox, thin_buyer_page
 - `/pages/v3-preview-privacy`: missing_trustbox, thin_buyer_page
@@ -37,6 +35,7 @@ These are not safe to fake or mass rewrite.
 - `/pages/calendly-pricing-history-2026`: missing_correction_cta, missing_methodology, thin_buyer_page
 - `/pages/figma-pricing-history-2026`: missing_correction_cta, missing_methodology, thin_buyer_page
 - `/pages/framer-pricing-history-2026`: missing_correction_cta, missing_methodology, thin_buyer_page
+- `/pages/freshbooks-pricing-history-2026`: missing_correction_cta, missing_methodology, thin_buyer_page
 - `/pages/ghost-pricing-history-2026`: missing_correction_cta, missing_methodology, thin_buyer_page
 - `/pages/github-pricing-history-2026`: missing_correction_cta, missing_methodology, thin_buyer_page
 - `/pages/grammarly-pricing-history-2026`: missing_correction_cta, missing_methodology, thin_buyer_page
@@ -45,6 +44,7 @@ These are not safe to fake or mass rewrite.
 - `/pages/linear-pricing-history-2026`: missing_correction_cta, missing_methodology, thin_buyer_page
 - `/pages/loom-pricing-history-2026`: missing_correction_cta, missing_methodology, thin_buyer_page
 - `/pages/netlify-pricing-history-2026`: missing_correction_cta, missing_methodology, thin_buyer_page
+- `/pages/quickbooks-pricing-history-2026`: missing_correction_cta, missing_methodology, thin_buyer_page
 - `/pages/surfer-pricing-history-2026`: missing_correction_cta, missing_methodology, thin_buyer_page
 - `/pages/trello-pricing-history-2026`: missing_correction_cta, missing_methodology, thin_buyer_page
 - `/pages/typeform-pricing-history-2026`: missing_correction_cta, missing_methodology, thin_buyer_page
@@ -85,7 +85,6 @@ These are not safe to fake or mass rewrite.
 - `/pages/educative-pricing-2026-plans-costs-what-you-actually-pay`: missing_correction_cta, missing_methodology, missing_trustbox
 - `/pages/elevenlabs-vs-synthesia-which-is-better-in-2026`: missing_correction_cta, missing_methodology, missing_trustbox
 - `/pages/fiverr-pro-worth-it-2026-honest-review`: missing_correction_cta, missing_methodology, missing_trustbox
-- `/pages/monday-com-pricing-history-2026`: missing_correction_cta, missing_methodology
 - `/pages/nordvpn-vs-windscribe-which-is-better-in-2026`: missing_correction_cta, missing_methodology, missing_trustbox
 - `/pages/shopify-vs-webflow-which-is-better-in-2026`: missing_correction_cta, missing_methodology, missing_trustbox
 - `/best-hr-software-2026`: missing_correction_cta
@@ -99,6 +98,7 @@ These are not safe to fake or mass rewrite.
 - `/pages/engagebay-coupon-code-promo-codes-2026-verified-discounts`: missing_correction_cta, missing_methodology, missing_trustbox
 - `/pages/hostpapa-pricing-2026-plans-costs-what-you-actually-pay`: missing_correction_cta, missing_methodology
 - `/pages/hubspot-pricing-history-2026`: missing_correction_cta, missing_methodology
+- `/pages/monday-com-pricing-history-2026`: missing_correction_cta, missing_methodology
 - `/pages/amplitude-pricing-2026-plans-costs-what-you-actually-pay`: missing_correction_cta, missing_methodology, thin_buyer_page
 - `/pages/linear-free-trial-2026-how-to-get-it-step-by-step`: missing_correction_cta, missing_methodology, thin_buyer_page
 - `/pages/rippling-promo-code-2026-discounts-deals-that-actually-work`: missing_correction_cta, missing_methodology, thin_buyer_page
