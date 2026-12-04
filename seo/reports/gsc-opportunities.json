@@ -1,5 +1,5 @@
 {
-  "endDate": "2026-11-30",
+  "endDate": "2026-12-01",
   "opportunities": [
     {
       "clicks": 0.0,
@@ -14,6 +14,16 @@
     {
       "clicks": 0.0,
       "ctr": 0.0,
+      "impressions": 28.0,
+      "page": "https://saaspare.org/pages/",
+      "position": 8.61,
+      "query": "",
+      "recommendedAction": "Rewrite title/meta for stronger buyer-intent CTR; keep content factual.",
+      "score": 47.17
+    },
+    {
+      "clicks": 0.0,
+      "ctr": 0.0,
       "impressions": 11.0,
       "page": "https://saaspare.org/deal-radar",
       "position": 1.82,
@@ -32,24 +42,14 @@
       "score": 25.22
     },
     {
-      "clicks": 0.0,
-      "ctr": 0.0,
-      "impressions": 31.0,
-      "page": "https://saaspare.org/pages/",
-      "position": 7.97,
-      "query": "",
-      "recommendedAction": "Rewrite title/meta for stronger buyer-intent CTR; keep content factual.",
-      "score": 20.62
-    },
-    {
       "clicks": 1.0,
-      "ctr": 0.0333,
-      "impressions": 30.0,
+      "ctr": 0.037,
+      "impressions": 27.0,
       "page": "https://saaspare.org/",
-      "position": 2.07,
+      "position": 2.19,
       "query": "",
       "recommendedAction": "Monitor and prioritize if impressions continue rising.",
-      "score": 0.6
+      "score": 0.54
     },
     {
       "clicks": 0.0,
@@ -112,5 +112,5 @@
   "rowsPulled": 10,
   "siteUrl": "sc-domain:saaspare.org",
   "skipped": false,
-  "startDate": "2026-11-02"
+  "startDate": "2026-11-03"
 }
