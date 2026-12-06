@@ -1,105 +1,105 @@
 {
-  "endDate": "2026-12-02",
+  "endDate": "2026-12-03",
   "opportunities": [
     {
       "clicks": 0.0,
       "ctr": 0.0,
-      "impressions": 23.0,
+      "impressions": 22.0,
       "page": "https://saaspare.org/pages/",
-      "position": 10.09,
+      "position": 10.5,
       "query": "saaspare.org",
       "recommendedAction": "Rewrite title/meta for stronger buyer-intent CTR; keep content factual.",
-      "score": 48.55
+      "score": 48.94
     },
     {
       "clicks": 0.0,
       "ctr": 0.0,
-      "impressions": 28.0,
+      "impressions": 27.0,
       "page": "https://saaspare.org/pages/",
-      "position": 8.61,
+      "position": 8.89,
       "query": "",
       "recommendedAction": "Rewrite title/meta for stronger buyer-intent CTR; keep content factual.",
-      "score": 47.17
+      "score": 47.43
     },
     {
       "clicks": 0.0,
       "ctr": 0.0,
-      "impressions": 11.0,
+      "impressions": 10.0,
       "page": "https://saaspare.org/deal-radar",
-      "position": 1.82,
+      "position": 1.9,
       "query": "saaspare.org",
       "recommendedAction": "Monitor and prioritize if impressions continue rising.",
-      "score": 25.22
+      "score": 25.2
     },
     {
       "clicks": 0.0,
       "ctr": 0.0,
-      "impressions": 11.0,
+      "impressions": 10.0,
       "page": "https://saaspare.org/deal-radar",
-      "position": 1.82,
+      "position": 1.9,
       "query": "",
       "recommendedAction": "Monitor and prioritize if impressions continue rising.",
-      "score": 25.22
+      "score": 25.2
     },
     {
       "clicks": 1.0,
-      "ctr": 0.037,
-      "impressions": 27.0,
+      "ctr": 0.0385,
+      "impressions": 26.0,
       "page": "https://saaspare.org/",
-      "position": 2.19,
+      "position": 2.23,
       "query": "",
       "recommendedAction": "Monitor and prioritize if impressions continue rising.",
-      "score": 0.54
+      "score": 0.52
     },
     {
       "clicks": 0.0,
       "ctr": 0.0,
-      "impressions": 17.0,
+      "impressions": 16.0,
       "page": "https://saaspare.org/",
-      "position": 1.76,
+      "position": 1.81,
       "query": "saaspare.org",
       "recommendedAction": "Monitor and prioritize if impressions continue rising.",
-      "score": 0.34
+      "score": 0.32
     },
     {
       "clicks": 0.0,
       "ctr": 0.0,
-      "impressions": 11.0,
+      "impressions": 10.0,
       "page": "https://saaspare.org/roi",
-      "position": 1.82,
+      "position": 1.9,
       "query": "saaspare.org",
       "recommendedAction": "Monitor and prioritize if impressions continue rising.",
-      "score": 0.22
+      "score": 0.2
     },
     {
       "clicks": 0.0,
       "ctr": 0.0,
-      "impressions": 11.0,
+      "impressions": 10.0,
       "page": "https://saaspare.org/shortlist",
-      "position": 1.82,
+      "position": 1.9,
       "query": "saaspare.org",
       "recommendedAction": "Monitor and prioritize if impressions continue rising.",
-      "score": 0.22
+      "score": 0.2
     },
     {
       "clicks": 0.0,
       "ctr": 0.0,
-      "impressions": 11.0,
+      "impressions": 10.0,
       "page": "https://saaspare.org/roi",
-      "position": 1.82,
+      "position": 1.9,
       "query": "",
       "recommendedAction": "Monitor and prioritize if impressions continue rising.",
-      "score": 0.22
+      "score": 0.2
     },
     {
       "clicks": 0.0,
       "ctr": 0.0,
-      "impressions": 11.0,
+      "impressions": 10.0,
       "page": "https://saaspare.org/shortlist",
-      "position": 1.82,
+      "position": 1.9,
       "query": "",
       "recommendedAction": "Monitor and prioritize if impressions continue rising.",
-      "score": 0.22
+      "score": 0.2
     }
   ],
   "pageClicks": {
@@ -112,5 +112,5 @@
   "rowsPulled": 10,
   "siteUrl": "sc-domain:saaspare.org",
   "skipped": false,
-  "startDate": "2026-11-04"
+  "startDate": "2026-11-05"
 }
