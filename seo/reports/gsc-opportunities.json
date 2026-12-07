@@ -1,5 +1,5 @@
 {
-  "endDate": "2026-12-03",
+  "endDate": "2026-12-04",
   "opportunities": [
     {
       "clicks": 0.0,
@@ -14,12 +14,12 @@
     {
       "clicks": 0.0,
       "ctr": 0.0,
-      "impressions": 27.0,
+      "impressions": 26.0,
       "page": "https://saaspare.org/pages/",
-      "position": 8.89,
+      "position": 9.19,
       "query": "",
       "recommendedAction": "Rewrite title/meta for stronger buyer-intent CTR; keep content factual.",
-      "score": 47.43
+      "score": 47.71
     },
     {
       "clicks": 0.0,
@@ -43,13 +43,13 @@
     },
     {
       "clicks": 1.0,
-      "ctr": 0.0385,
-      "impressions": 26.0,
+      "ctr": 0.0417,
+      "impressions": 24.0,
       "page": "https://saaspare.org/",
-      "position": 2.23,
+      "position": 2.12,
       "query": "",
       "recommendedAction": "Monitor and prioritize if impressions continue rising.",
-      "score": 0.52
+      "score": 0.48
     },
     {
       "clicks": 0.0,
@@ -112,5 +112,5 @@
   "rowsPulled": 10,
   "siteUrl": "sc-domain:saaspare.org",
   "skipped": false,
-  "startDate": "2026-11-05"
+  "startDate": "2026-11-06"
 }
