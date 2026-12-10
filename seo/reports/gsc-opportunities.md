@@ -2,7 +2,7 @@
 
 Status: connected
 Site: sc-domain:saaspare.org
-Range: 2026-11-08 to 2026-12-06
+Range: 2026-11-09 to 2026-12-07
 Rows pulled: 10
 
 ## Top Opportunities
@@ -10,5 +10,5 @@ Rows pulled: 10
 - Score 25.0: `https://saaspare.org/deal-radar` query `saaspare.org` - impressions 8.0, CTR 0.0, position 1.88. Monitor and prioritize if impressions continue rising.
 - Score 25.0: `https://saaspare.org/deal-radar` query `(page rollup)` - impressions 8.0, CTR 0.0, position 1.88. Monitor and prioritize if impressions continue rising.
 - Score 20.44: `https://saaspare.org/pages/` query `(page rollup)` - impressions 22.0, CTR 0.0, position 7.5. Rewrite title/meta for stronger buyer-intent CTR; keep content factual.
-- Score 20.42: `https://saaspare.org/` query `(page rollup)` - impressions 21.0, CTR 0.0, position 2.14. Rewrite title/meta for stronger buyer-intent CTR; keep content factual.
+- Score 20.4: `https://saaspare.org/` query `(page rollup)` - impressions 20.0, CTR 0.0, position 1.95. Rewrite title/meta for stronger buyer-intent CTR; keep content factual.
 - Score 0.26: `https://saaspare.org/` query `saaspare.org` - impressions 13.0, CTR 0.0, position 1.77. Monitor and prioritize if impressions continue rising.
