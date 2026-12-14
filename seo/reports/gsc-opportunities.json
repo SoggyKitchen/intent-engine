@@ -1,5 +1,5 @@
 {
-  "endDate": "2026-12-10",
+  "endDate": "2026-12-11",
   "opportunities": [
     {
       "clicks": 0.0,
@@ -8,6 +8,16 @@
       "page": "https://saaspare.org/pages/",
       "position": 8.72,
       "query": "saaspare.org",
+      "recommendedAction": "Add internal links, source-backed FAQ, and stronger above-fold verdict to push into top 10.",
+      "score": 27.08
+    },
+    {
+      "clicks": 0.0,
+      "ctr": 0.0,
+      "impressions": 18.0,
+      "page": "https://saaspare.org/pages/",
+      "position": 8.72,
+      "query": "",
       "recommendedAction": "Add internal links, source-backed FAQ, and stronger above-fold verdict to push into top 10.",
       "score": 27.08
     },
@@ -34,22 +44,12 @@
     {
       "clicks": 0.0,
       "ctr": 0.0,
-      "impressions": 22.0,
-      "page": "https://saaspare.org/pages/",
-      "position": 7.5,
-      "query": "",
-      "recommendedAction": "Rewrite title/meta for stronger buyer-intent CTR; keep content factual.",
-      "score": 20.44
-    },
-    {
-      "clicks": 0.0,
-      "ctr": 0.0,
-      "impressions": 20.0,
+      "impressions": 17.0,
       "page": "https://saaspare.org/",
-      "position": 1.95,
+      "position": 2.53,
       "query": "",
-      "recommendedAction": "Rewrite title/meta for stronger buyer-intent CTR; keep content factual.",
-      "score": 20.4
+      "recommendedAction": "Monitor and prioritize if impressions continue rising.",
+      "score": 0.34
     },
     {
       "clicks": 0.0,
@@ -72,5 +72,5 @@
   "rowsPulled": 10,
   "siteUrl": "sc-domain:saaspare.org",
   "skipped": false,
-  "startDate": "2026-11-12"
+  "startDate": "2026-11-13"
 }
