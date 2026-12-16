@@ -1,10 +1,10 @@
 # Dominance scoreboard — saaspare.org vs saaspare.com
 
-Generated 2026-12-15. GSC window 2026-11-13 to 2026-12-11.
+Generated 2026-12-16. GSC window 2026-11-15 to 2026-12-13.
 
 **Goal:** beat saaspare.com on every axis below. Not "improve". Beat.
 
-> **Manual numbers are 100 days old.** Re-measure in Search Atlas.
+> **Manual numbers are 101 days old.** Re-measure in Search Atlas.
 
 ## Automated (re-measured every run)
 
@@ -34,7 +34,7 @@ Generated 2026-12-15. GSC window 2026-11-13 to 2026-12-11.
 
 | Source | Impressions (28d) |
 |---|---|
-| Branded (`saaspare.org` typed as a query) | 39 |
+| Branded (`saaspare.org` typed as a query) | 31 |
 | **Non-branded (real topical demand)** | **0** |
 
 Non-branded impressions are the whole game. Branded impressions only prove
