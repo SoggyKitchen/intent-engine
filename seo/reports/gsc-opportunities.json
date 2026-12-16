@@ -1,32 +1,32 @@
 {
-  "endDate": "2026-12-12",
+  "endDate": "2026-12-13",
   "opportunities": [
     {
       "clicks": 0.0,
       "ctr": 0.0,
-      "impressions": 18.0,
+      "impressions": 15.0,
       "page": "https://saaspare.org/pages/",
-      "position": 8.72,
+      "position": 10.0,
       "query": "saaspare.org",
       "recommendedAction": "Add internal links, source-backed FAQ, and stronger above-fold verdict to push into top 10.",
-      "score": 27.08
+      "score": 28.3
     },
     {
       "clicks": 0.0,
       "ctr": 0.0,
-      "impressions": 18.0,
+      "impressions": 15.0,
       "page": "https://saaspare.org/pages/",
-      "position": 8.72,
+      "position": 10.0,
       "query": "",
       "recommendedAction": "Add internal links, source-backed FAQ, and stronger above-fold verdict to push into top 10.",
-      "score": 27.08
+      "score": 28.3
     },
     {
       "clicks": 0.0,
       "ctr": 0.0,
-      "impressions": 8.0,
+      "impressions": 6.0,
       "page": "https://saaspare.org/deal-radar",
-      "position": 1.88,
+      "position": 2.0,
       "query": "saaspare.org",
       "recommendedAction": "Monitor and prioritize if impressions continue rising.",
       "score": 25.0
@@ -34,9 +34,9 @@
     {
       "clicks": 0.0,
       "ctr": 0.0,
-      "impressions": 8.0,
+      "impressions": 6.0,
       "page": "https://saaspare.org/deal-radar",
-      "position": 1.88,
+      "position": 2.0,
       "query": "",
       "recommendedAction": "Monitor and prioritize if impressions continue rising.",
       "score": 25.0
@@ -44,22 +44,22 @@
     {
       "clicks": 0.0,
       "ctr": 0.0,
-      "impressions": 17.0,
+      "impressions": 14.0,
       "page": "https://saaspare.org/",
-      "position": 2.53,
+      "position": 2.79,
       "query": "",
       "recommendedAction": "Monitor and prioritize if impressions continue rising.",
-      "score": 0.34
+      "score": 0.28
     },
     {
       "clicks": 0.0,
       "ctr": 0.0,
-      "impressions": 13.0,
+      "impressions": 10.0,
       "page": "https://saaspare.org/",
-      "position": 1.77,
+      "position": 1.9,
       "query": "saaspare.org",
       "recommendedAction": "Monitor and prioritize if impressions continue rising.",
-      "score": 0.26
+      "score": 0.2
     }
   ],
   "pageClicks": {
@@ -72,5 +72,5 @@
   "rowsPulled": 10,
   "siteUrl": "sc-domain:saaspare.org",
   "skipped": false,
-  "startDate": "2026-11-14"
+  "startDate": "2026-11-15"
 }
