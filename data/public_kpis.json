@@ -1,6 +1,6 @@
 {
   "_comment": "Single source of truth for public-facing KPI counts. Regenerate via scripts/sync_public_kpis.py.",
-  "generated_at_utc": "2026-12-16T14:18:07+00:00",
+  "generated_at_utc": "2026-12-17T09:44:48+00:00",
   "page_counts": {
     "total_buyer_pages": 1572,
     "comparison_pages": 940,
