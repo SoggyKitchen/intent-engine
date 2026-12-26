@@ -2,7 +2,7 @@
 
 Status: connected
 Site: sc-domain:saaspare.org
-Range: 2026-11-24 to 2026-12-22
+Range: 2026-11-25 to 2026-12-23
 Rows pulled: 10
 
 ## Top Opportunities
