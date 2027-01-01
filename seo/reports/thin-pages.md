@@ -129,7 +129,7 @@
 - `/pages/basecamp-vs-wrike-which-is-better-in-2026`: 613 words, score 94.06
 - `/pages/best-ai-voice-generator-2026`: 776 words, score 92.88
 - `/pages/best-cheap-vps-hosting-2026`: 755 words, score 92.78
-- `/pages/best-ecommerce-platforms-2026`: 645 words, score 85.72
+- `/pages/best-ecommerce-platforms-2026`: 648 words, score 85.74
 - `/pages/best-elevenlabs-alternatives-in-2026-free-paid`: 543 words, score 86.72
 - `/pages/best-encrypted-cloud-storage-2026-business`: 466 words, score 80.83
 - `/pages/best-fiverr-alternatives-2026`: 475 words, score 85.38
@@ -140,7 +140,7 @@
 - `/pages/best-saas-deals-this-week-2026`: 440 words, score 83.7
 - `/pages/best-sucuri-alternatives-in-2026-free-paid`: 518 words, score 86.59
 - `/pages/best-surfshark-alternatives-in-2026-free-paid`: 520 words, score 86.6
-- `/pages/best-vpn-australia-2026`: 774 words, score 86.37
+- `/pages/best-vpn-australia-2026`: 777 words, score 86.38
 - `/pages/best-vpn-for-gaming-2026`: 680 words, score 86.9
 - `/pages/best-vpn-for-privacy-and-security-2026`: 661 words, score 89.31
 - `/pages/bigcommerce-coupon-2026-discount-codes-promo`: 625 words, score 91.12

@@ -199,7 +199,7 @@
 - `/pages/best-devtools-for-secure-offline-capable-ai-development-in-2025` (best_of, 93.0/100): title_length_outside_target
 - `/pages/best-devtools-for-secure-scalable-b2b-software-integrations-in-2025` (best_of, 93.0/100): title_length_outside_target
 - `/pages/best-ecommerce-platform-2026` (best_of, 97.5/100): missing_correction_cta
-- `/pages/best-ecommerce-platforms-2026` (best_of, 85.72/100): missing_correction_cta, missing_methodology, missing_trustbox, thin_buyer_page, title_length_outside_target
+- `/pages/best-ecommerce-platforms-2026` (review, 85.74/100): missing_correction_cta, missing_methodology, missing_trustbox, thin_buyer_page, title_length_outside_target
 - `/pages/best-elementor-alternatives-in-2026-free-paid` (alternatives, 94.5/100): missing_correction_cta, title_length_outside_target
 - `/pages/best-elevenlabs-alternatives-in-2026-free-paid` (alternatives, 86.72/100): missing_correction_cta, missing_trustbox, thin_buyer_page
 - `/pages/best-email-autoresponder-software-2026` (review, 99.0/100): title_length_outside_target
@@ -236,7 +236,7 @@
 - `/pages/best-seo-tools-for-small-business-in-2026-ranked-reviewed` (pricing, 97.0/100): title_length_outside_target
 - `/pages/best-sucuri-alternatives-in-2026-free-paid` (alternatives, 86.59/100): missing_correction_cta, missing_trustbox, thin_buyer_page
 - `/pages/best-surfshark-alternatives-in-2026-free-paid` (alternatives, 86.6/100): missing_correction_cta, missing_trustbox, thin_buyer_page
-- `/pages/best-vpn-australia-2026` (best_of, 86.37/100): missing_correction_cta, missing_methodology, missing_trustbox, thin_buyer_page, title_length_outside_target
+- `/pages/best-vpn-australia-2026` (review, 86.38/100): missing_correction_cta, missing_methodology, missing_trustbox, thin_buyer_page, title_length_outside_target
 - `/pages/best-vpn-business-software-for-startups-in-2026-ranked` (best_of, 95.0/100): title_length_outside_target
 - `/pages/best-vpn-for-gaming-2026` (best_of, 86.9/100): missing_correction_cta, missing_methodology, missing_trustbox, thin_buyer_page
 - `/pages/best-vpn-for-privacy-and-security-2026` (best_of, 89.31/100): missing_correction_cta, missing_trustbox, thin_buyer_page
