@@ -182,20 +182,6 @@
     "premium": false
   },
   {
-    "file": "site/pages/best-accounting-software-for-freelancers-in-2026.html",
-    "fixes": [
-      "canonical",
-      "image_alt",
-      "internal_links",
-      "meta",
-      "organization_schema",
-      "schema_safety",
-      "trust_block"
-    ],
-    "path": "/pages/best-accounting-software-for-freelancers-in-2026",
-    "premium": false
-  },
-  {
     "file": "site/pages/best-ecommerce-platforms-2026.html",
     "fixes": [
       "canonical",
