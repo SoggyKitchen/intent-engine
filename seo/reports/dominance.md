@@ -1,10 +1,10 @@
 # Dominance scoreboard — saaspare.org vs saaspare.com
 
-Generated 2027-01-01. GSC window 2026-11-30 to 2026-12-28.
+Generated 2027-01-02. GSC window 2026-12-01 to 2026-12-29.
 
 **Goal:** beat saaspare.com on every axis below. Not "improve". Beat.
 
-> **Manual numbers are 117 days old.** Re-measure in Search Atlas.
+> **Manual numbers are 118 days old.** Re-measure in Search Atlas.
 
 ## Automated (re-measured every run)
 
